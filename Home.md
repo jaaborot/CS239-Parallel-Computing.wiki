@@ -1,0 +1,1 @@
+Welcome to the CS239-Parallel-Computing wiki! This repository will contain all the exercises and projects during my CS239 Parallel Computing class. Implementation of each exercise and project will be documented to guide the reader in better understanding them.
